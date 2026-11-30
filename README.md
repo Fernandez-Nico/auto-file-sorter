@@ -22,18 +22,18 @@ git clone https://github.com/Fernandez-Nico/auto-file-sorter.git
 
 ### 1. Cambia de directorio hacia la nueva carpeta
 ```Bash
-cd Gestor-Interactivo-de-Usuarios
+cd auto-file-sorter
 ```
 ### 2. Dar permisos de ejecución:
 
 ```Bash
-chmod +x gestor_usuarios.sh
+chmod +x auto-file_sorter.sh
 ```
 
 ### 3. Ejecutarlo con permisos de administrador:
 
 ```Bash
-sudo ./gestor_usuarios.sh
+sudo ./auto_file_sorter.sh
 ```
 
 ## Opcional: Indicar una ruta personalizada como parámetro
