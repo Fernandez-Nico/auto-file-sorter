@@ -2,10 +2,6 @@
 Script automatizado en Bash diseñado para entornos Linux que limpia, clasifica y organiza de forma inteligente los archivos sueltos de un directorio (como la carpeta de descargas o un volumen compartido) en subcategorías ordenadas según su extensión.
 
 
-# 🗂️ Organizador Automático de Descargas en Bash
-
-Script automatizado en Bash diseñado para entornos Linux (ASIR) que limpia, clasifica y organiza de forma inteligente los archivos sueltos de un directorio (como la carpeta de descargas o un volumen compartido) en subcategorías ordenadas según su extensión.
-
 ## 🚀 Características principales
 - **Clasificación por categorías:** Agrupa automáticamente ficheros en carpetas específicas (`Documentos`, `Imagenes`, `Videos`, `Audio`, `Comprimidos`, `Scripts`).
 - **Arrays asociativos en Bash:** Utiliza estructuras de datos avanzadas para mapear extensiones con sus respectivas carpetas de destino.
