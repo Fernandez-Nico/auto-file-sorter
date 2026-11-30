@@ -27,7 +27,7 @@ cd auto-file-sorter
 ### 2. Dar permisos de ejecución:
 
 ```Bash
-chmod +x auto-file_sorter.sh
+chmod +x auto_file_sorter.sh
 ```
 
 ### 3. Ejecutarlo con permisos de administrador:
